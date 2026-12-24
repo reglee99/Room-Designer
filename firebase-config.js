@@ -9,3 +9,4 @@ const firebaseConfig = {
   appId: "1:560006398027:web:217da804174662104ecdce"
 };
 window.FIREBASE_CONFIG = firebaseConfig;
+window.RECAPTCHA_KEY = "6Le79E8uAAAAAPVYEbugBqBcUKCg-BOrXo_KOyJJ";
